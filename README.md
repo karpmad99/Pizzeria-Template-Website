@@ -3,6 +3,8 @@
 Szablon strony pizzerii z panelem edycji menu i godzin otwarcia.
 Wszystkie dane i grafiki są przykładowe.
 
+**Demo:** https://pizzeria-template-website.vercel.app/ (panel pod `/admin` wymaga konta).
+
 **Stos:** React, TypeScript, Vite, Tailwind, Supabase (Postgres, Auth, RLS, Realtime), Vitest.
 
 ## Uruchomienie
