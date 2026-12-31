@@ -33,6 +33,16 @@ a zmiany zostają w przeglądarce.
 5. Nadaj mu rolę:
    `insert into public.admins select id from auth.users where email = 'TWOJ_EMAIL';`
 
+## Hosting (Vercel)
+
+1. Na vercel.com wybierz **Add New → Project** i zaimportuj to repozytorium.
+2. Dodaj zmienne środowiskowe `VITE_SUPABASE_URL` i `VITE_SUPABASE_ANON_KEY`
+   (tylko klucz publiczny). Bez nich strona działa w trybie demo.
+3. Kliknij **Deploy**. Kolejne wypchnięcia na `main` publikują się same.
+
+Plik `vercel.json` sprawia, że `/admin` działa także po odświeżeniu strony.
+Po zmianie zmiennych trzeba ponowić wdrożenie, bo trafiają do aplikacji podczas budowania.
+
 ## Sprawdzenia
 
 ```bash
@@ -55,6 +65,6 @@ atrapą schematu `auth` i sprawdza, kto może czytać i zapisywać.
 
 ## Ograniczenia
 
-- Logowanie, zapis i Realtime nie były jeszcze sprawdzone na prawdziwym projekcie Supabase.
+- Logowanie, zapis i Realtime sprawdzono ręcznie; nie ma dla nich testów automatycznych.
 - Brak testów komponentów, PWA i prerenderingu dla wyszukiwarek.
-- Na hostingu trzeba przekierować `/admin` na `index.html`.
+- Na innym hostingu niż Vercel trzeba samemu przekierować `/admin` na `index.html`.
