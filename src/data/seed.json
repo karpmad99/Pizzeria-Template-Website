@@ -1,0 +1,137 @@
+{
+  "heroDescription": "Tu wpisz krótki opis lokalu: co podajesz i dlaczego warto wpaść.",
+  "more": {
+    "title": "Więcej o nas",
+    "intro": "Kilka zdań o tym, co wyróżnia Twój lokal.",
+    "foodTitle": "Nasza kuchnia",
+    "foodDesc": "Opisz składniki, specjalności i sezonowe dania.",
+    "placeTitle": "Nasze miejsce",
+    "placeDesc": "Opisz salę, ogródek albo dowóz."
+  },
+  "contact": {
+    "phone": "000 000 000",
+    "address": "ul. Przykładowa 1, 00-000 Miasto"
+  },
+  "hours": {
+    "mon": null,
+    "tue": {
+      "opens": "12:00",
+      "closes": "21:00"
+    },
+    "wed": {
+      "opens": "12:00",
+      "closes": "21:00"
+    },
+    "thu": {
+      "opens": "12:00",
+      "closes": "21:00"
+    },
+    "fri": {
+      "opens": "12:00",
+      "closes": "23:00"
+    },
+    "sat": {
+      "opens": "13:00",
+      "closes": "23:00"
+    },
+    "sun": {
+      "opens": "13:00",
+      "closes": "20:00"
+    }
+  },
+  "menu": [
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "visible": true,
+      "priceColumns": [
+        "mała",
+        "duża"
+      ],
+      "items": [
+        {
+          "id": "pomidorowa",
+          "name": "Pomidorowa",
+          "description": "sos pomidorowy, mozzarella, bazylia",
+          "prices": [
+            "25 zł",
+            "35 zł"
+          ],
+          "visible": true
+        },
+        {
+          "id": "grzybowa",
+          "name": "Grzybowa",
+          "description": "sos pomidorowy, mozzarella, pieczarki, tymianek",
+          "prices": [
+            "28 zł",
+            "39 zł"
+          ],
+          "visible": true
+        },
+        {
+          "id": "ostra",
+          "name": "Ostra",
+          "description": "sos pomidorowy, mozzarella, salami, chili",
+          "prices": [
+            "31 zł",
+            "43 zł"
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "dodatki",
+      "name": "Dodatki",
+      "visible": true,
+      "priceColumns": [],
+      "items": [
+        {
+          "id": "frytki",
+          "name": "Frytki",
+          "description": "",
+          "prices": [
+            "10 zł"
+          ],
+          "visible": true
+        },
+        {
+          "id": "sos",
+          "name": "Sos czosnkowy",
+          "description": "",
+          "prices": [
+            "3 zł"
+          ],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "napoje",
+      "name": "Napoje",
+      "visible": true,
+      "priceColumns": [],
+      "items": [
+        {
+          "id": "lemoniada",
+          "name": "Lemoniada",
+          "description": "domowa, 0,4 l",
+          "prices": [
+            "12 zł"
+          ],
+          "visible": true
+        },
+        {
+          "id": "herbata",
+          "name": "Herbata",
+          "description": "",
+          "prices": [
+            "8 zł"
+          ],
+          "visible": true
+        }
+      ]
+    }
+  ]
+}
