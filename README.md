@@ -70,3 +70,7 @@ atrapą schematu `auth` i sprawdza, kto może czytać i zapisywać.
 - Logowanie, zapis i Realtime sprawdzono ręcznie; nie ma dla nich testów automatycznych.
 - Brak testów komponentów, PWA i prerenderingu dla wyszukiwarek.
 - Na innym hostingu niż Vercel trzeba samemu przekierować `/admin` na `index.html`.
+
+## Zdjęcia
+
+Darmowe zdjęcia z Unsplash; źródła w `public/images/CREDITS.md`. Podmień je na zdjęcia swojego lokalu pod tymi samymi nazwami.

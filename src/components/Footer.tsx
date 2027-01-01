@@ -7,7 +7,7 @@ export function Footer({ contact, consent }: { contact: SiteContent['contact']; 
   return (
     <>
       <footer className="bg-secondary text-sm text-white">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-3 sm:flex-row sm:justify-between">
+        <div className="mx-auto flex max-w-6xl flex-col items-center gap-2 px-4 py-4 text-center sm:flex-row sm:justify-between">
           <span>{SITE.name} · {contact.address}</span>
           <span className="flex gap-4">
             <a href={phoneHref(contact.phone)}>{contact.phone}</a>
